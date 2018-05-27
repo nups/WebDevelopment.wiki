@@ -1,0 +1,2 @@
+Welcome to the WebDevelopment wiki!
+This repo is in sync of my progress. I have very basic idea of web development, but like to explore it. I believe everyone generally has basic idea of HTML, CSS. Thus starting with javascript.
